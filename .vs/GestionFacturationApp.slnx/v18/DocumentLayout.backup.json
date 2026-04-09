@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureligne.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureligne.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\factureform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\modiferfacture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\modiferfacture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\modifierligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\modifierligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\factureligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\gestionfacturationapp\\forms\\addfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\addfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\gestionfacturationapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\gestionfacturationapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\factureligne.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\factureligne.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\modifierligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\modifierligne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\modiferfacture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\modiferfacture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\modifierligne.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\modifierligne.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\addfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\addfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\fournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\fournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|c:\\users\\loq\\desktop\\c sharp s2\\projet g\\gestionfacturationapp\\gestionfacturationapp\\forms\\addfournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7158F0B-F9B6-8032-5E87-5EFC782A59E9}|GestionFacturationApp\\GestionFacturationApp.csproj|solutionrelative:gestionfacturationapp\\forms\\addfournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 272,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\Program.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\Program.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\Program.cs",
+              "RelativeToolTip": "GestionFacturationApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:15:37.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "factureligne.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureligne.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureligne.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:51:36.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "factureform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureform.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:30:33.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "factureform.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureform.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureform.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAApwPIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:30:39.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "factureligne.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.Designer.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureligne.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.Designer.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureligne.Designer.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAAD4v4EBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T23:13:39.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\fournisseur.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\fournisseur.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwC4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T23:09:29.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fournisseur.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\fournisseur.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\fournisseur.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:25:20.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\DbConnection.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\DbConnection.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\DbConnection.cs",
+              "RelativeToolTip": "GestionFacturationApp\\DbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T16:25:28.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "factureform.resx",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.resx",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureform.resx",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.resx",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureform.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-07T16:25:17.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Modifierligne.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Modifierligne.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Modifierligne.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:03:53.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "factureform.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.Designer.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureform.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureform.Designer.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureform.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAlwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:34:50.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "modiferFacture.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\modiferFacture.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\modiferFacture.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\modiferFacture.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\modiferFacture.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T22:58:33.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Addfournisseur.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.cs [Design]",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Addfournisseur.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:00:18.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "factureligne.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureligne.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureligne.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:51:41.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GestionFacturationApp.csproj",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\GestionFacturationApp.csproj",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\GestionFacturationApp.csproj",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\GestionFacturationApp.csproj",
+              "RelativeToolTip": "GestionFacturationApp\\GestionFacturationApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T04:28:38.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "factureligne.resx",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.resx",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\factureligne.resx",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\factureligne.resx",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\factureligne.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-24T16:36:33.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Modifierligne.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Modifierligne.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Modifierligne.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAIAwwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:18:27.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "modiferFacture.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\modiferFacture.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\modiferFacture.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\modiferFacture.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\modiferFacture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T23:27:47.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Modifierligne.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.Designer.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Modifierligne.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Modifierligne.Designer.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Modifierligne.Designer.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAwIQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:15:09.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Addfournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Addfournisseur.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAnwBwAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:00:24.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "fournisseur.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.Designer.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\fournisseur.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\fournisseur.Designer.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\fournisseur.Designer.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAApwKkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T23:28:07.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Addfournisseur.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.Designer.cs",
+              "RelativeDocumentMoniker": "GestionFacturationApp\\forms\\Addfournisseur.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\c sharp s2\\projet G\\GestionFacturationApp\\GestionFacturationApp\\forms\\Addfournisseur.Designer.cs",
+              "RelativeToolTip": "GestionFacturationApp\\forms\\Addfournisseur.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:01:53.728Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

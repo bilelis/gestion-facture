@@ -1,0 +1,77 @@
+﻿using Microsoft.Data.SqlClient;
+using System;
+using System.Data;
+using System.Windows.Forms;
+namespace GestionFacturationApp
+{
+    public partial class Test : Form
+    {
+        private object data;
+
+        public Test()
+        {
+            InitializeComponent();
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Start_Click(object sender, EventArgs e)
+        {
+
+            try
+            {
+                DbConnection db = new DbConnection();
+                SqlConnection con = db.GetConnection();
+                con.Open();
+                MessageBox.Show("Connexion réussie ✅");
+                con.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur: " + ex.Message);
+            }
+        }
+
+        private void Test_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnadd_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void show_Click(object sender, EventArgs e)
+        {
+            show_Click(sender, e, data);
+        }
+
+        private void show_Click(object sender, EventArgs e, object data1)
+        {
+            DbConnection db = new DbConnection();
+            SqlConnection con = db.GetConnection();
+            con.Open();
+            string query = "SELECT * FROM Clients";
+            SqlCommand cmd = new SqlCommand(query, con);
+            var reader = cmd.ExecuteReader();
+
+            var table = new DataTable();
+            table.Load(reader);
+            data.DataSource = table;
+        }
+
+        private void data_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // Your code here
+        }
+    }
+}

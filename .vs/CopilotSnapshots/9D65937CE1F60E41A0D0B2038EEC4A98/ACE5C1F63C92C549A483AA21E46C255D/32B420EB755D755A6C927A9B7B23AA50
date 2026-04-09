@@ -1,0 +1,63 @@
+﻿using Microsoft.Data.SqlClient;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace GestionFacturationApp.forms
+{
+    public partial class factureform : Form
+    {
+        public factureform()
+
+        {
+            InitializeComponent();
+
+        }
+        void LoadFournisseur()
+        {
+            DbConnection db = new DbConnection();
+            SqlConnection con = db.GetConnection();
+
+            SqlDataAdapter da = new SqlDataAdapter(
+                "SELECT IdFournisseur, Nom FROM Fournisseur", con);
+
+            DataTable dt = new DataTable();
+            da.Fill(dt);
+
+            cb.DataSource = dt;
+            cb.DisplayMember = "Nom";
+            cb.ValueMember = "IdFournisseur";
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            DbConnection db = new DbConnection();
+            SqlConnection con = db.GetConnection();
+            con.Open();
+            string query = "SELECT * FROM Facture";
+            SqlDataAdapter cmd = new SqlDataAdapter(query, con);
+
+
+            DataTable table = new DataTable();
+            cmd.Fill(table);
+            dataF.AutoGenerateColumns = true;
+            dataF.DataSource = table;
+        }
+
+        private void factureform_Load(object sender, EventArgs e)
+        {
+            LoadFournisseur();
+        }
+    }
+}

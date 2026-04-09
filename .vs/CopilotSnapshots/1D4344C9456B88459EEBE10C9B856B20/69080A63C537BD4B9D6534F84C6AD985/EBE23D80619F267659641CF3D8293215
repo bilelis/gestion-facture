@@ -1,0 +1,115 @@
+﻿using Microsoft.Data.SqlClient;
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace GestionFacturationApp
+{
+    public partial class Fournisseur : Form
+    {
+        public Fournisseur()
+        {
+            InitializeComponent();
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            DbConnection db = new DbConnection();
+            SqlConnection con = db.GetConnection();
+            con.Open();
+            string query = "SELECT * FROM Fournisseur";
+            SqlDataAdapter cmd = new SqlDataAdapter(query, con);
+
+
+            DataTable table = new DataTable();
+            cmd.Fill(table);
+            data.AutoGenerateColumns = true;
+            data.DataSource = table;
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+            try
+            {
+                DbConnection db = new DbConnection();
+                SqlConnection con = db.GetConnection();
+                con.Open();
+                MessageBox.Show("Connexion réussie ✅");
+                con.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur: " + ex.Message);
+            }
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+        void LoadFournisseur()
+        {
+            DbConnection db = new DbConnection();
+            SqlConnection con = db.GetConnection();
+
+            string query = "SELECT * FROM Fournisseur";
+
+            SqlDataAdapter da = new SqlDataAdapter(query, con);
+
+            DataTable dt = new DataTable();
+            da.Fill(dt);
+
+            data.DataSource = dt;
+            con.Close();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            DbConnection DB = new DbConnection();
+            SqlConnection con = DB.GetConnection();
+            con.Open();
+            string query = "INSERT INTO Fournisseur (Nom, Adresse, Telephone, Email, MatriculeFiscal) " +
+                   "VALUES (@Nom,@Adresse,@Telephone,@Email,@Matricule)";
+
+            SqlCommand cmd = new SqlCommand(query, con);
+
+            cmd.Parameters.AddWithValue("@Nom", txt_nom.Text);
+            cmd.Parameters.AddWithValue("@Adresse", txt_adr.Text);
+            cmd.Parameters.AddWithValue("@Telephone", txt_telephone.Text);
+            cmd.Parameters.AddWithValue("@Email", txt_email.Text);
+            cmd.Parameters.AddWithValue("@Matricule", txt_matricule.Text);
+
+            con.Open();
+            cmd.ExecuteNonQuery();
+            con.Close();
+
+            MessageBox.Show("Fournisseur ajouté");
+
+            LoadFournisseur();
+            con.Close();
+        }
+
+        private void txt_mareicule_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

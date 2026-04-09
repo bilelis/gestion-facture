@@ -1,0 +1,73 @@
+﻿using System;
+using System.Windows.Forms;
+using System.Collections.Generic;
+
+namespace GestionFacturationApp
+{
+    public partial class MainForm : Form
+    {
+        private readonly FournisseurRepository _fournisseurRepo;
+        private readonly FactureRepository _factureRepo;
+        private readonly string _connectionString = "Data Source=.;Initial Catalog=GestionFacturation;Integrated Security=True";
+
+        public MainForm()
+        {
+            InitializeComponent();
+            _fournisseurRepo = new FournisseurRepository(_connectionString);
+            _factureRepo = new FactureRepository(_connectionString);
+            LoadFournisseurs();
+            LoadFactures();
+            LoadFournisseursInCombo();
+        }
+
+        private void LoadFournisseurs()
+        {
+            var fournisseurs = _fournisseurRepo.GetAll();
+            dgvFournisseurs.DataSource = fournisseurs;
+        }
+
+        private void LoadFactures()
+        {
+            var factures = _factureRepo.GetAll();
+            dgvFactures.DataSource = factures;
+        }
+
+        private void LoadFournisseursInCombo()
+        {
+            var fournisseurs = _fournisseurRepo.GetAll();
+            cbFournisseurFacture.DataSource = fournisseurs;
+            cbFournisseurFacture.DisplayMember = "Nom";
+            cbFournisseurFacture.ValueMember = "IdFournisseur";
+        }
+
+        private void btnAjouterFournisseur_Click(object sender, EventArgs e)
+        {
+            var fournisseur = new Fournisseur
+            {
+                Nom = txtNom.Text,
+                Adresse = txtAdresse.Text,
+                Telephone = txtTelephone.Text,
+                Email = txtEmail.Text
+            };
+            _fournisseurRepo.Add(fournisseur);
+            LoadFournisseurs();
+            LoadFournisseursInCombo();
+        }
+
+        private void btnAjouterFacture_Click(object sender, EventArgs e)
+        {
+            if (cbFournisseurFacture.SelectedValue == null) return;
+            var facture = new Facture
+            {
+                IdFournisseur = (int)cbFournisseurFacture.SelectedValue,
+                NumeroFacture = txtNumeroFacture.Text,
+                DateFacture = dtpDateFacture.Value,
+                MontantHT = decimal.TryParse(txtMontantHT.Text, out var ht) ? ht : 0,
+                MontantTVA = decimal.TryParse(txtMontantTVA.Text, out var tva) ? tva : 0,
+                Statut = txtStatut.Text
+            };
+            _factureRepo.Add(facture);
+            LoadFactures();
+        }
+    }
+}
